@@ -1,0 +1,4 @@
+aiohttp>=3.9
+discord.py>=2.4
+PyJWT>=2.8
+python-dotenv>=1.0
